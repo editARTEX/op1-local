@@ -262,7 +262,7 @@ html[dir="rtl"] .lbl{white-space:normal}
         else if (ac.status === ac.IDLE)         cacheReady();
         else if (ac.status === ac.DOWNLOADING)  cacheDownloading();
         else if (!navigator.onLine || ac.status === ac.OBSOLETE) cacheError();
-        else setCache(grT("cache_checking"), false);
+        else cacheReady();
     }
 
     /* Re-translate the dynamic status rows and picker when the user picks a
